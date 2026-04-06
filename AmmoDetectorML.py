@@ -22,7 +22,7 @@ IMG_WIDTH = 384
 BATCH_SIZE = 32
 EPOCHS = 5
 
-DATA_DIR = 'army_pics'
+DATA_DIR = 'WW2'
 TRAIN_DIR = os.path.join(DATA_DIR, 'train')
 VAL_DIR = os.path.join(DATA_DIR, 'validation')
 TEST_DIR = os.path.join(DATA_DIR, 'test')
